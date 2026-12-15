@@ -20,15 +20,15 @@ public class Cinema
 	// inizio ad impostarmi i motodi di ripresa che so che mi serviranno sicuramente. Dopo, per facilitarmi la lettura, mi creero setter e getter in successione
 	public ArrayList<Integer> getSinistra()
 	{
-		return sinistra; // con questo metodo mi riprendo l'arraylist di sinistra. NON LA CREO, MA FACCIO IN BODO DI RENDERLA RICHIAMABILE
+		return sinistra; // con questo metodo mi riprendo l'arraylist di sinistra. NON LA CREO, MA FACCIO IN MODO DI RENDERLA RICHIAMABILE
 	}
 	public ArrayList<Integer> getCentro()
 	{
-		return centro; // con questo metodo mi riprendo l'arraylist del centro. NON LA CREO, MA FACCIO IN BODO DI RENDERLA RICHIAMABILE
+		return centro; // con questo metodo mi riprendo l'arraylist del centro. NON LA CREO, MA FACCIO IN MODO DI RENDERLA RICHIAMABILE
 	}
 	public ArrayList<Integer> getDestra()
 	{
-		return destra; // con questo metodo mi riprendo l'arraylist di destra. NON LA CREO, MA FACCIO IN BODO DI RENDERLA RICHIAMABILE
+		return destra; // con questo metodo mi riprendo l'arraylist di destra. NON LA CREO, MA FACCIO IN MODO DI RENDERLA RICHIAMABILE
 	}
 	
 	//---------------------------------------------------------------------
@@ -146,7 +146,7 @@ public class Cinema
 		
 		//ora, per la traccia avanzata, mi viene chiesto di lavorare su una sala a capienza "infinita" (restando nel limite dell'assurdo.) e so di avere 3 zone su cui assegnare i posti. INOLTRE ho un metodo che mi calcola quanti posti ha la mia sala... Quindi prendo il risultato di quel metodo e lo divido per 3, sapendo che Java, come gli ho chiesto, mi restituisce un int "getPostiTotali()"
 		
-		int limitiPerZona = getPostiTotali()/3;
+		int limitiPerZona = (int)Math.ceil(getPostiTotali()/3.0);
 		System.out.println("Assegnazione posti in corso...");
 		System.out.println(""); 
 		//sempre l'eye candy mentre lavora il programma
