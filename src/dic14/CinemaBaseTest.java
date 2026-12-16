@@ -16,7 +16,8 @@ public class CinemaBaseTest
 		mioCinema.setSpettatori(biglietti);
 		mioCinema.assegnaPosti();
 		mioCinema.stampaPosti();
-
+		input.close();
+		System.exit(0);
 	}
 
 }
